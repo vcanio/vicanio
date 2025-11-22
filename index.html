@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicente Canio | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="theme-toggle" class="theme-btn" aria-label="Cambiar tema">
+        <span id="theme-icon">🌙</span>
+    </button>
+
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container">
+        
+        <section class="hero">
+            <p class="accent-text" style="font-weight: 600;">👋 Hola, soy</p>
+            <h1>Vicente Canio.</h1>
+            <p class="subtitle">Estudiante de Ingeniería en Informática. <br>Transformo ideas en código y problemas en soluciones.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Mis Herramientas</h2>
+            <div class="card">
+                <div class="skill-tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">Java</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">HTML & CSS</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">Git / GitHub</span>
+                    <span class="tag">Lógica</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Lo que he creado</h2>
+            <div class="grid-layout">
+                
+                <article class="card project-card">
+                    <h3>Gestor Académico</h3>
+                    <p class="card-desc">
+                        App web para organizar entregas y exámenes. Backend en Django y frontend minimalista.
+                    </p>
+                    <a href="#" class="project-link">Ver proyecto <span>→</span></a>
+                </article>
+
+                <article class="card project-card">
+                    <h3>Bot de Discord</h3>
+                    <p class="card-desc">
+                        Bot en Node.js que notifica horarios de clase y busca recursos universitarios automáticamente.
+                    </p>
+                    <a href="#" class="project-link">Ver código <span>→</span></a>
+                </article>
+
+                <article class="card project-card">
+                    <h3>Clon de Spotify</h3>
+                    <p class="card-desc">
+                        Práctica de CSS Grid y Flexbox replicando la interfaz responsive del reproductor web.
+                    </p>
+                    <a href="#" class="project-link">Ver Demo <span>→</span></a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>¿Hablamos?</h2>
+            <p>Siempre abierto a nuevas ideas, colaboraciones o prácticas.</p>
+            <a href="mailto:vicente@email.com" class="btn-cta">Enviar mensaje 👋</a>
+        </section>
+
+        <footer>
+            <p>Vicente Canio © 2025 | Ingeniería Informática</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
